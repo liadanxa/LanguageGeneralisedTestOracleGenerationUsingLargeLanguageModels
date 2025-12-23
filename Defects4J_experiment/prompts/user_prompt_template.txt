@@ -1,0 +1,130 @@
+Generate a Python JPype-based-based test oracle for the method-under-test (MuT) described in the prompt, taken from the '$method_under_test' method from the '$class_under_test' in the Java '$project_name' library.
+[STRUCTURE]
+```python
+# === ORACLE MICRO-SKELETON (LLM: fill ONLY the marked spots) =================
+import jpype
+# from jpype.types import JDouble, JInt, JLong  # uncomment if you need primitives
+# from jpype import JClass, JObject             # uncomment if you need Number casting
+
+
+EPS = 1e-9  # default numeric tolerance (edit if needed)
+
+
+# LLM-FILL: map exceptions that *indicate the bug* → short reason (others => UNDEFINED)
+FAIL_EXCEPTIONS = {
+    # "java.lang.IndexOutOfBoundsException": "thrown under buggy path",
+}
+
+
+# LLM-FILL (ONE line): actually call the Java method-under-test (MuT).
+# Keep exactly one of the example styles, then delete the rest/comment.
+def CALL_MUT(receiver_or_class, *args, **kwargs):
+    # --- EXAMPLE A (instance, primitive double overload) ---
+    # return receiver_or_class.<MUT_NAME>(JDouble(args[0]), JDouble(args[1]))
+
+
+    # --- EXAMPLE B (instance, Number,Number overload) ---
+    # Number = JClass("java.lang.Number"); Double = JClass("java.lang.Double")
+    # nx = JObject(Double(float(args[0])), Number)
+    # ny = JObject(Double(float(args[1])), Number)
+    # return receiver_or_class.<MUT_NAME>(nx, ny)
+
+
+    # --- EXAMPLE C (static method) ---
+    # from <PKG.FQN> import <ClassName>
+    # return ClassName.<MUT_NAME>(*args, **kwargs)
+
+
+    raise NotImplementedError("LLM: implement the single call to the MuT here")
+
+
+def oracle_<MUT_NAME>(receiver_or_class, *args, **kwargs):
+    '''
+    Return (verdict, message, details) where verdict ∈ {"PASSING","FAILING","UNDEFINED"}.
+    Keep this signature and the overall structure unchanged.
+    '''
+
+
+    # (optional) LLM-FILL: tiny pre-state reads used by your rules (sizes, flags, fields)
+    # size_before = receiver_or_class.size()  # example
+
+
+    try:
+        ret = CALL_MUT(receiver_or_class, *args, **kwargs)
+
+
+    except jpype.JException as e:
+        et = e.getClass().getName()  # JPype: Java exception class
+        msg = str(e)
+
+
+        # LLM-FILL (optional): gate by arg predicate if the bug only fails for specific inputs
+        # if et == "java.lang.NumberFormatException" and <COND on args>:
+        #     return "FAILING", "bug-signature exception for these args", {"exception": et, "args": args}
+
+
+        if et in FAIL_EXCEPTIONS:
+            return "FAILING", f"{et}: {FAIL_EXCEPTIONS[et]}", {"exception": et, "args": args}
+        return "UNDEFINED", f"{et}: {msg}", {"exception": et, "args": args}
+
+
+    # (optional) LLM-FILL: tiny post-state reads for side-effect rules
+    # size_after = receiver_or_class.size()
+
+
+    # ----------------- LLM-FILL: FAILING rules (no-exception path) -----------------
+    # Express the bug’s conditions as simple if/elif checks on ret/args/state.
+    # if <COND_1 on ret or receiver_or_class or args>:
+    #     return "FAILING", "why this indicates the bug", {"ret": str(ret), "args": args}
+    # elif <COND_2>:
+    #     return "FAILING", "another bug reason", {"ret": str(ret), "args": args}
+
+
+    # ----------------- (optional) LLM-FILL: PASS checks -----------------
+    # If you need explicit confirmations (else default PASSING), require them here:
+    # if not (<PASS_COND_1> and <PASS_COND_2>):
+    #     return "UNDEFINED", "pass requirement not met", {"ret": str(ret), "args": args}
+
+
+    # Default: behaved as expected
+    return "PASSING", "OK", {"ret": str(ret), "args": args}
+# ==============================================================================
+
+
+# -------- HOW TO INSTRUCT THE LLM --------
+# - Fill ONLY: FAIL_EXCEPTIONS (if any), CALL_MUT (one line), and the IF blocks in the oracle.
+# - Use fully-qualified Java exception names in FAIL_EXCEPTIONS.
+# - If the bug is exception-driven AND only for certain inputs, gate the failure by arg predicates.
+# - If the bug is value/state-driven, add those checks in the FAILING rules after the try.
+# - Keep the return shape exactly: (verdict, message, details).
+# - For overloads:
+#   * Use jpype.types (e.g., JDouble) to pick primitive signatures like (double,double), OR
+#   * Use JClass + JObject to cast to java.lang.Number to pick (Number,Number).
+```
+
+
+[DOCUMENTATION]
+CLASS DOCUMENTATION:
+$class_javadoc
+
+
+METHOD DOCUMENTATION:
+$method_javadoc
+
+
+HELPER METHOD(S) DOCUMENTATION:
+$helper_methods
+
+
+[BUG REPORT]
+$bug_report
+
+
+[METHOD UNDER TEST]
+```java
+$method_source
+```
+
+
+[FINAL INSTRUCTION]
+Generate the Python-based test oracle for the Method Under Test, following the structure provided and using the documentation and source code for guidance. Do NOT hard-code any numeric values or specific parameters. Your oracle should accept **any** valid input, compute the expected bounds on the fly, and only then decide PASSING, FAILING or UNDEFINED.

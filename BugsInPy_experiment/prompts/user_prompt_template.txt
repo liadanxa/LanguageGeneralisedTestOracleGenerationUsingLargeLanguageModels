@@ -1,0 +1,122 @@
+Generate a Python test oracle for the method-under-test (MuT) described in the prompt, taken from the '$method_under_test' method from the '$class_under_test' module in the Python '$project_name' package library.
+[STRUCTURE]
+```python
+# === PYTHON ORACLE MICRO-SKELETON (LLM: fill ONLY the marked spots) ==========
+# LLM-FILL: map exceptions that *indicate the bug* → short reason (others => UNDEFINED)
+FAIL_EXCEPTIONS = {
+   # ValueError: "bug-specific error condition",
+   # KeyError: "wrong key path triggered by bug",
+}
+
+# LLM-FILL (ONE line): actually call the Python function-under-test (MuT).
+# Keep exactly one of the example styles, then delete the rest/comment.
+def CALL_MUT(*args, **kwargs) -> Any:
+   # Example A: module-level function
+   # from <package.module> import <MUT_NAME>
+   # return <MUT_NAME>(*args, **kwargs)
+
+   # Example B: bound method on an object passed as first arg
+   # obj = args[0]
+   # real_args = args[1:]
+   # return obj.<MUT_NAME>(*real_args, **kwargs)
+
+   raise NotImplementedError("LLM: implement the single call to the MuT here")
+
+def oracle_<MUT_NAME>(*args, **kwargs):
+   '''
+   Return (verdict, message, details) where verdict ∈ {"PASSING","FAILING","UNDEFINED"}.
+   Keep this signature and the overall structure unchanged.
+   '''
+
+   # (optional) LLM-FILL:
+   # Read any PRE-STATE you care about from args or global state *before* the call.
+   # For example, length of a list, file existence, environment flags, etc.
+   # pre_len = len(args[0]) if args else None
+
+   try:
+       ret = CALL_MUT(*args, **kwargs)
+
+   except Exception as e:
+       etype = type(e)
+
+       # LLM-FILL (optional): gate by arg predicate if the bug only fails for specific inputs
+       # For example:
+       # if etype is ValueError and <COND on args/kwargs>:
+       #     return "FAILING", "bug-signature exception for these args", { "exception": repr(e), "args": args, "kwargs": kwargs }
+
+       if etype in FAIL_EXCEPTIONS:
+           return (
+               "FAILING",
+               f"{ename}: {FAIL_EXCEPTIONS[etype]}",
+               {"exception": ename, "args": args, "kwargs": kwargs},
+           )
+       return (
+           "UNDEFINED",
+           f"{ename}: {msg}",
+           {"exception": ename, "args": args, "kwargs": kwargs},
+       )
+
+   # (optional) LLM-FILL: tiny post-state reads for side-effect rules
+   # For example,
+   # post_len = len(args[0]) if args else None
+
+   # --------------- LLM-FILL: FAILING rules (no-exception path) ---------------
+   # Express the bug’s conditions as simple if/elif checks on ret / args / state.
+   # Example shape:
+   # if <COND_1 involving ret/args/kwargs/pre/post-state>:
+   #     return "FAILING", "why this indicates the bug", {
+   #         "ret": repr(ret),
+   #         "args": args,
+   #         "kwargs": kwargs,
+   #     }
+   #
+   # elif <COND_2>:
+   #     return "FAILING", "another bug reason", {
+   #         "ret": repr(ret),
+   #         "args": args,
+   #         "kwargs": kwargs,
+   #     }
+
+   # --------------- (optional) LLM-FILL: explicit PASS checks -----------------
+   # If you need explicit confirmations (else default PASSING), require them here:
+   # Example shape:
+   # if not (<PASS_COND_1> and <PASS_COND_2>):
+   #     return "UNDEFINED", "pass requirements not fully met", {
+   #         "ret": repr(ret),
+   #         "args": args,
+   #         "kwargs": kwargs,
+   #     }
+
+   # Default: behaved as expected
+   return "PASSING", "OK", {"ret": repr(ret), "args": args, "kwargs": kwargs}
+# ==============================================================================
+# -------- HOW TO INSTRUCT THE LLM --------
+# - Fill ONLY: FAIL_EXCEPTIONS (if any), CALL_MUT (one line), and the IF blocks in the oracle.
+# - Use fully-qualified Python exception names in FAIL_EXCEPTIONS.
+# - If the bug is exception-driven AND only for certain inputs, gate the failure by arg predicates.
+# - If the bug is value/state-driven, add those checks in the FAILING rules after the try.
+# - Keep the return shape exactly: (verdict, message, details).
+# - Do NOT raise exceptions from the oracle itself.
+´´´
+
+[DOCUMENTATION]
+
+METHOD DOCUMENTATION:
+$method_doc
+
+CLASS / FILE DOCUMENTATION:
+$module_doc
+
+HELPER METHOD(S) DOCUMENTATION:
+$helper_doc
+
+[BUG REPORT]
+$bug_report
+
+[METHOD UNDER TEST]
+```python
+$method_source
+```
+
+[FINAL INSTRUCTION]
+Generate the Python-based test oracle for the Method Under Test, following the structure provided and using the documentation and source code for guidance. Do NOT hard-code any numeric values or specific parameters. Your oracle should accept **any** valid input, compute the expected bounds on the fly, and only then decide PASSING, FAILING or UNDEFINED.

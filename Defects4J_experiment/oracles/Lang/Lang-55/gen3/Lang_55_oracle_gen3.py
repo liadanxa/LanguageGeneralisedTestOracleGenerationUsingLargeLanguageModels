@@ -1,0 +1,65 @@
+# === ORACLE MICRO-SKELETON (LLM: fill ONLY the marked spots) =================
+import jpype
+# from jpype.types import JDouble, JInt, JLong  # uncomment if you need primitives
+from jpype import JClass                        # needed to call the Java method
+
+
+EPS = 1e-9  # default numeric tolerance (edit if needed)
+
+
+# LLM-FILL: map exceptions that *indicate the bug* → short reason (others => UNDEFINED)
+FAIL_EXCEPTIONS = {
+    "java.lang.IllegalStateException": "StopWatch is not running, cannot stop.",
+}
+
+
+# LLM-FILL (ONE line): actually call the Java method-under-test (MuT).
+# Keep exactly one of the example styles, then delete the rest/comment.
+def CALL_MUT(receiver_or_class, *args, **kwargs):
+    return receiver_or_class.stop()
+
+
+def oracle_stop(receiver_or_class, *args, **kwargs):
+    '''
+    Return (verdict, message, details) where verdict ∈ {"PASSING","FAILING","UNDEFINED"}.
+    Keep this signature and the overall structure unchanged.
+    '''
+
+
+    # (optional) LLM-FILL: tiny pre-state reads used by your rules (sizes, flags, fields)
+    initial_time = receiver_or_class.getTime()  # Get initial time before stopping
+
+
+    try:
+        CALL_MUT(receiver_or_class, *args, **kwargs)
+
+
+    except jpype.JException as e:
+        et = e.getClass().getName()  # JPype: Java exception class
+        msg = str(e)
+
+
+        # LLM-FILL (optional): gate by arg predicate if the bug only fails for specific inputs
+        # if et == "java.lang.IllegalStateException" and <COND on args>:
+        #     return "FAILING", "bug-signature exception for these args", {"exception": et, "args": args}
+
+
+        if et in FAIL_EXCEPTIONS:
+            return "FAILING", f"{et}: {FAIL_EXCEPTIONS[et]}", {"exception": et, "args": args}
+        return "UNDEFINED", f"{et}: {msg}", {"exception": et, "args": args}
+
+
+    # ----------------- LLM-FILL: FAILING rules (no-exception path) -----------------
+    # After stopping, check if the time has increased incorrectly
+    final_time = receiver_or_class.getTime()  # Get time after stopping
+    if final_time > initial_time:
+        return "FAILING", "Time increased after stop() call, which is incorrect.", {"initial_time": initial_time, "final_time": final_time}
+
+
+    # ----------------- (optional) LLM-FILL: PASS checks -----------------
+    # No additional pass checks needed; absence of exceptions and correct time behavior implies passing.
+
+
+    # Default: behaved as expected
+    return "PASSING", "OK", {"initial_time": initial_time, "final_time": final_time}
+# ==============================================================================

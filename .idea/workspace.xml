@@ -1,0 +1,964 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="3ccf002a-4425-483a-b28a-40760b973830" name="Changes" comment="LLM-Driven Language Generalised Test Oracle Generation">
+      <change afterPath="$PROJECT_DIR$/.idea/harnessFunction.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BugsInPy_experiment/artefacts/tests4py_artefacts.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BugsInPy_experiment/oracles/PySnooper-2/PySnooper_2_oracle_gen1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BugsInPy_experiment/oracles/PySnooper-2/PySnooper_2_oracle_gen2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BugsInPy_experiment/oracles/PySnooper-2/PySnooper_2_oracle_gen3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BugsInPy_experiment/oracles/PySnooper-2/PySnooper_2_oracle_gen4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BugsInPy_experiment/oracles/PySnooper-2/PySnooper_2_oracle_gen5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BugsInPy_experiment/oracles/PySnooper-3/PySnooper_3_oracle_gen1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BugsInPy_experiment/oracles/PySnooper-3/PySnooper_3_oracle_gen2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BugsInPy_experiment/oracles/PySnooper-3/PySnooper_3_oracle_gen3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BugsInPy_experiment/oracles/PySnooper-3/PySnooper_3_oracle_gen4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BugsInPy_experiment/oracles/PySnooper-3/PySnooper_3_oracle_gen5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BugsInPy_experiment/oracles/cookiecutter-3/cookiecutter_3_oracle_gen1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BugsInPy_experiment/oracles/cookiecutter-3/cookiecutter_3_oracle_gen2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BugsInPy_experiment/oracles/cookiecutter-3/cookiecutter_3_oracle_gen3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BugsInPy_experiment/oracles/cookiecutter-3/cookiecutter_3_oracle_gen4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BugsInPy_experiment/oracles/cookiecutter-3/cookiecutter_3_oracle_gen5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BugsInPy_experiment/oracles/test4py_oracle_creation.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BugsInPy_experiment/oracles/youtube-dl-3/youtube-dl_3_oracle_gen1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BugsInPy_experiment/oracles/youtube-dl-3/youtube-dl_3_oracle_gen2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BugsInPy_experiment/oracles/youtube-dl-3/youtube-dl_3_oracle_gen3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BugsInPy_experiment/oracles/youtube-dl-3/youtube-dl_3_oracle_gen4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BugsInPy_experiment/oracles/youtube-dl-3/youtube-dl_3_oracle_gen5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BugsInPy_experiment/prompts/system_prompt_template.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BugsInPy_experiment/prompts/tests4py_llm_prompts.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BugsInPy_experiment/prompts/tests4py_prompt_creation.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BugsInPy_experiment/prompts/user_prompt_template.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BugsInPy_experiment/results/results.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BugsInPy_experiment/t4p_exemplar_cache/exemplar_artefacts.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BugsInPy_experiment/t4p_exemplar_cache/exemplar_assistant.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BugsInPy_experiment/t4p_exemplar_cache/exemplar_oracle.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BugsInPy_experiment/t4p_exemplar_cache/exemplar_user_prompt.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BugsInPy_experiment/t4p_exemplar_cache/run_thefuck1_oracle_eval_diversity.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BugsInPy_experiment/t4p_exemplar_cache/tests4py_unittests_diversity.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BugsInPy_experiment/t4p_exemplar_cache/thefuck1_oracle_results_diversity.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/bug_reports/bugs_index.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/bug_reports/bugs_text/Chart1.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/bug_reports/bugs_text/Chart12.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/bug_reports/bugs_text/Chart5.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/bug_reports/bugs_text/Lang16.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/bug_reports/bugs_text/Lang20.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/bug_reports/bugs_text/Lang22.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/bug_reports/bugs_text/Lang35.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/bug_reports/bugs_text/Lang39.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/bug_reports/bugs_text/Lang41.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/bug_reports/bugs_text/Lang43.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/bug_reports/bugs_text/Lang45.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/bug_reports/bugs_text/Lang46.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/bug_reports/bugs_text/Lang50.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/bug_reports/bugs_text/Lang51.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/bug_reports/bugs_text/Lang55.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/bug_reports/bugs_text/Lang57.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/bug_reports/bugs_text/Lang59.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/bug_reports/bugs_text/Lang61.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/bug_reports/bugs_text/Lang7.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/bug_reports/bugs_text/Math103.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/bug_reports/bugs_text/Math2.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/bug_reports/bugs_text/Math20.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/bug_reports/bugs_text/Math22.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/bug_reports/bugs_text/Math39.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/bug_reports/bugs_text/Math49.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/bug_reports/bugs_text/Math50.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/bug_reports/bugs_text/Math53.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/bug_reports/bugs_text/Math56.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/bug_reports/bugs_text/Math58.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/bug_reports/bugs_text/Math60.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/bug_reports/bugs_text/Math70.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/bug_reports/bugs_text/Math73.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/bug_reports/bugs_text/Math74.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/bug_reports/bugs_text/Math8.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/bug_reports/bugs_text/Math81.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/bug_reports/bugs_text/Math95.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/bug_reports/bugs_text/Math98.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/bug_reports/bugs_text/Time11.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/bug_reports/bugs_text/Time14.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/bug_reports/bugs_text/Time4.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/bug_reports/extract_bug_reports.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/bug_reports/selected-bug-urls.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/buggy_methods/defect4j_buggy_methods_extraction.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/buggy_methods/extracted_buggy_methods.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/defects4j_artefacts.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/javadocs/defects4j_javadocs_extraction.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/artefacts/javadocs/extracted_javadocs_methods.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/d4j_exemplar_cache/exemplar_assistant.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/d4j_exemplar_cache/exemplar_oracle.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/d4j_exemplar_cache/exemplar_user_prompt.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/d4j_exemplar_cache/time_4_prompt.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Chart/Chart-1/FailingTests_refined.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Chart/Chart-1/PassingTests_refined.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Chart/Chart-1/gen1/Chart_1_oracle_gen1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Chart/Chart-1/gen1/FailingTests_refined_results_1.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Chart/Chart-1/gen1/PassingTests_refined_results_1.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Chart/Chart-1/gen2/Chart_1_oracle_gen2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Chart/Chart-1/gen2/FailingTests_refined_results_2.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Chart/Chart-1/gen2/PassingTests_refined_results_2.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Chart/Chart-1/gen3/Chart_1_oracle_gen3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Chart/Chart-1/gen3/FailingTests_refined_results_3.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Chart/Chart-1/gen3/PassingTests_refined_results_3.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Chart/Chart-1/gen4/Chart_1_oracle_gen4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Chart/Chart-1/gen4/FailingTests_refined_results_4.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Chart/Chart-1/gen4/PassingTests_refined_results_4.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Chart/Chart-1/gen5/Chart_1_oracle_gen5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Chart/Chart-1/gen5/FailingTests_refined_results_5.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Chart/Chart-1/gen5/PassingTests_refined_results_5.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Chart/Chart-5/FailingTests_refined.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Chart/Chart-5/PassingTests_refined.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Chart/Chart-5/gen1/Chart_5_oracle_gen1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Chart/Chart-5/gen1/FailingTests_refined_results_1.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Chart/Chart-5/gen1/PassingTests_refined_results_1.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Chart/Chart-5/gen2/Chart_5_oracle_gen2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Chart/Chart-5/gen2/FailingTests_refined_results_2.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Chart/Chart-5/gen2/PassingTests_refined_results_2.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Chart/Chart-5/gen3/Chart_5_oracle_gen3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Chart/Chart-5/gen3/FailingTests_refined_results_3.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Chart/Chart-5/gen3/PassingTests_refined_results_3.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Chart/Chart-5/gen4/Chart_5_oracle_gen4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Chart/Chart-5/gen4/FailingTests_refined_results_4.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Chart/Chart-5/gen4/PassingTests_refined_results_4.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Chart/Chart-5/gen5/Chart_5_oracle_gen5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Chart/Chart-5/gen5/FailingTests_refined_results_5.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Chart/Chart-5/gen5/PassingTests_refined_results_5.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Chart/Chart_12/Chart_12_oracle_gen1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Chart/Chart_12/Chart_12_oracle_gen2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Chart/Chart_12/Chart_12_oracle_gen3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Chart/Chart_12/Chart_12_oracle_gen4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Chart/Chart_12/Chart_12_oracle_gen5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-16/FailingTests_refined.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-16/PassingTests_refined.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-16/gen1/FailingTests_refined_results_1.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-16/gen1/Lang_16_oracle_gen1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-16/gen1/PassingTests_refined_results_1.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-16/gen2/FailingTests_refined_results_2.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-16/gen2/Lang_16_oracle_gen2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-16/gen2/PassingTests_refined_results_2.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-16/gen3/FailingTests_refined_results_3.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-16/gen3/Lang_16_oracle_gen3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-16/gen3/PassingTests_refined_results_3.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-16/gen4/FailingTests_refined_results_4.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-16/gen4/Lang_16_oracle_gen4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-16/gen4/PassingTests_refined_results_4.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-16/gen5/FailingTests_refined_results_5.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-16/gen5/Lang_16_oracle_gen5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-16/gen5/PassingTests_refined_results_5.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-39/FailingTests_refined.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-39/PassingTests_refined.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-39/gen1/FailingTests_refined_results_1.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-39/gen1/Lang_39_oracle_gen1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-39/gen1/PassingTests_refined_results_1.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-39/gen2/FailingTests_refined_results_2.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-39/gen2/Lang_39_oracle_gen2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-39/gen2/PassingTests_refined_results_2.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-39/gen3/FailingTests_refined_results_3.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-39/gen3/Lang_39_oracle_gen3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-39/gen3/PassingTests_refined_results_3.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-39/gen4/FailingTests_refined_results_4.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-39/gen4/Lang_39_oracle_gen4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-39/gen4/PassingTests_refined_results_4.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-39/gen5/FailingTests_refined_results_5.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-39/gen5/Lang_39_oracle_gen5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-39/gen5/PassingTests_refined_results_5.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-45/FailingTests_refined.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-45/PassingTests_refined.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-45/gen1/FailingTests_refined_results_1.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-45/gen1/Lang_45_oracle_gen1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-45/gen1/PassingTests_refined_results_1.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-45/gen2/FailingTests_refined_results_2.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-45/gen2/Lang_45_oracle_gen2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-45/gen2/PassingTests_refined_results_2.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-45/gen3/FailingTests_refined_results_3.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-45/gen3/Lang_45_oracle_gen3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-45/gen3/PassingTests_refined_results_3.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-45/gen4/FailingTests_refined_results_4.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-45/gen4/Lang_45_oracle_gen4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-45/gen4/PassingTests_refined_results_4.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-45/gen5/FailingTests_refined_results_5.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-45/gen5/Lang_45_oracle_gen5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-45/gen5/PassingTests_refined_results_5.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-46/FailingTests_refined.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-46/PassingTests_refined.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-46/gen1/FailingTests_refined_results_1.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-46/gen1/Lang_46_oracle_gen1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-46/gen1/PassingTests_refined_results_1.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-46/gen2/FailingTests_refined_results_2.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-46/gen2/Lang_46_oracle_gen2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-46/gen2/PassingTests_refined_results_2.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-46/gen3/FailingTests_refined_results_3.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-46/gen3/Lang_46_oracle_gen3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-46/gen3/PassingTests_refined_results_3.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-46/gen4/FailingTests_refined_results_4.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-46/gen4/Lang_46_oracle_gen4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-46/gen4/PassingTests_refined_results_4.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-46/gen5/FailingTests_refined_results_5.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-46/gen5/Lang_46_oracle_gen5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-46/gen5/PassingTests_refined_results_5.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-50a/FailingTests_refined.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-50a/PassingTests_refined.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-50a/gen1/FailingTests_refined_results_1.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-50a/gen1/Lang_50a_oracle_gen1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-50a/gen1/PassingTests_refined_results_1.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-50a/gen2/FailingTests_refined_results_2.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-50a/gen2/Lang_50a_oracle_gen2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-50a/gen2/PassingTests_refined_results_2.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-50a/gen3/FailingTests_refined_results_3.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-50a/gen3/Lang_50a_oracle_gen3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-50a/gen3/PassingTests_refined_results_3.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-50a/gen4/FailingTests_refined_results_4.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-50a/gen4/Lang_50a_oracle_gen4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-50a/gen4/PassingTests_refined_results_4.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-50a/gen5/FailingTests_refined_results_5.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-50a/gen5/Lang_50a_oracle_gen5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-50a/gen5/PassingTests_refined_results_5.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-51/FailingTests_refined.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-51/PassingTests_refined.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-51/gen1/FailingTests_refined_results_1.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-51/gen1/Lang_51_oracle_gen1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-51/gen1/PassingTests_refined_results_1.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-51/gen2/FailingTests_refined_results_2.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-51/gen2/Lang_51_oracle_gen2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-51/gen2/PassingTests_refined_results_2.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-51/gen3/FailingTests_refined_results_3.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-51/gen3/Lang_51_oracle_gen3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-51/gen3/PassingTests_refined_results_3.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-51/gen4/FailingTests_refined_results_4.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-51/gen4/Lang_51_oracle_gen4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-51/gen4/PassingTests_refined_results_4.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-51/gen5/FailingTests_refined_results_5.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-51/gen5/Lang_51_oracle_gen5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-51/gen5/PassingTests_refined_results_5.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-55/FailingTests_refined.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-55/PassingTests_refined.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-55/gen1/FailingTests_refined_results_1.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-55/gen1/Lang_55_oracle_gen1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-55/gen1/PassingTests_refined_results_1.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-55/gen2/FailingTests_refined_results_2.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-55/gen2/Lang_55_oracle_gen2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-55/gen2/PassingTests_refined_results_2.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-55/gen3/FailingTests_refined_results_3.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-55/gen3/Lang_55_oracle_gen3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-55/gen3/PassingTests_refined_results_3.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-55/gen4/FailingTests_refined_results_4.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-55/gen4/Lang_55_oracle_gen4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-55/gen4/PassingTests_refined_results_4.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-55/gen5/FailingTests_refined_results_5.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-55/gen5/Lang_55_oracle_gen5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-55/gen5/PassingTests_refined_results_5.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-61a/FailingTests_refined.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-61a/PassingTests_refined.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-61a/gen1/FailingTests_refined_results_1.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-61a/gen1/Lang_61a_oracle_gen1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-61a/gen1/PassingTests_refined_results_1.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-61a/gen2/FailingTests_refined_results_2.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-61a/gen2/Lang_61a_oracle_gen2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-61a/gen2/PassingTests_refined_results_2.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-61a/gen3/FailingTests_refined_results_3.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-61a/gen3/Lang_61a_oracle_gen3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-61a/gen3/PassingTests_refined_results_3.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-61a/gen4/FailingTests_refined_results_4.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-61a/gen4/Lang_61a_oracle_gen4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-61a/gen4/PassingTests_refined_results_4.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-61a/gen5/FailingTests_refined_results_5.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-61a/gen5/PassingTests_refined_results_5.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-7/FailingTests_refined.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-7/PassingTests_refined.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-7/gen1/FailingTests_refined_results_1.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-7/gen1/Lang_7_oracle_gen1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-7/gen1/PassingTests_refined_results_1.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-7/gen2/FailingTests_refined_results_2.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-7/gen2/Lang_7_oracle_gen2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-7/gen2/PassingTests_refined_results_2.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-7/gen3/FailingTests_refined_results_3.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-7/gen3/Lang_7_oracle_gen3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-7/gen3/PassingTests_refined_results_3.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-7/gen4/FailingTests_refined_results_4.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-7/gen4/Lang_7_oracle_gen4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-7/gen4/PassingTests_refined_results_4.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-7/gen5/FailingTests_refined_results_5.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-7/gen5/Lang_7_oracle_gen5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang-7/gen5/PassingTests_refined_results_5.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang_20/Lang_20_oracle_gen1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang_20/Lang_20_oracle_gen2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang_20/Lang_20_oracle_gen3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang_20/Lang_20_oracle_gen4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang_20/Lang_20_oracle_gen5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang_22/Lang_22_oracle_gen1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang_22/Lang_22_oracle_gen2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang_22/Lang_22_oracle_gen3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang_22/Lang_22_oracle_gen4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang_22/Lang_22_oracle_gen5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang_35a/Lang_35a_oracle_gen1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang_35a/Lang_35a_oracle_gen2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang_35a/Lang_35a_oracle_gen3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang_35a/Lang_35a_oracle_gen4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang_35a/Lang_35a_oracle_gen5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang_35b/Lang_35b_oracle_gen1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang_35b/Lang_35b_oracle_gen2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang_35b/Lang_35b_oracle_gen3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang_35b/Lang_35b_oracle_gen4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang_35b/Lang_35b_oracle_gen5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang_41/Lang_41_oracle_gen1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang_41/Lang_41_oracle_gen2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang_41/Lang_41_oracle_gen3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang_41/Lang_41_oracle_gen4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang_41/Lang_41_oracle_gen5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang_43/Lang_43_oracle_gen1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang_43/Lang_43_oracle_gen2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang_43/Lang_43_oracle_gen3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang_43/Lang_43_oracle_gen4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang_43/Lang_43_oracle_gen5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang_50b/Lang_50b_oracle_gen1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang_50b/Lang_50b_oracle_gen2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang_50b/Lang_50b_oracle_gen3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang_50b/Lang_50b_oracle_gen4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang_50b/Lang_50b_oracle_gen5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang_59/Lang_59_oracle_gen1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang_59/Lang_59_oracle_gen2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang_59/Lang_59_oracle_gen3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang_59/Lang_59_oracle_gen4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang_59/Lang_59_oracle_gen5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang_61b/Lang_61b_oracle_gen1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang_61b/Lang_61b_oracle_gen2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang_61b/Lang_61b_oracle_gen3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang_61b/Lang_61b_oracle_gen4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Lang/Lang_61b/Lang_61b_oracle_gen5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-22/FailingTests_refined.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-22/PassingTests_refined.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-22/gen1/FailingTests_refined_results_1.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-22/gen1/Math_22_oracle_gen1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-22/gen1/PassingTests_refined_results_1.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-22/gen2/FailingTests_refined_results_2.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-22/gen2/Math_22_oracle_gen2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-22/gen2/PassingTests_refined_results_2.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-22/gen3/FailingTests_refined_results_3.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-22/gen3/Math_22_oracle_gen3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-22/gen3/PassingTests_refined_results_3.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-22/gen4/FailingTests_refined_results_4.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-22/gen4/Math_22_oracle_gen4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-22/gen4/PassingTests_refined_results_4.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-22/gen5/FailingTests_refined_results_5.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-22/gen5/Math_22_oracle_gen5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-22/gen5/PassingTests_refined_results_5.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-49/FailingTests_refined.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-49/PassingTests_refined.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-49/gen1/FailingTests_refined_results_1.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-49/gen1/Math_49_oracle_gen1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-49/gen1/PassingTests_refined_results_1.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-49/gen2/FailingTests_refined_results_2.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-49/gen2/Math_49_oracle_gen2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-49/gen2/PassingTests_refined_results_2.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-49/gen3/FailingTests_refined_results_3.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-49/gen3/Math_49_oracle_gen3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-49/gen3/PassingTests_refined_results_3.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-49/gen4/FailingTests_refined_results_4.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-49/gen4/Math_49_oracle_gen4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-49/gen4/PassingTests_refined_results_4.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-49/gen5/FailingTests_refined_results_5.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-49/gen5/Math_49_oracle_gen5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-49/gen5/PassingTests_refined_results_5.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-56/FailingTests_refined.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-56/PassingTests_refined.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-56/gen1/FailingTests_refined_results_1.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-56/gen1/Math_56_oracle_gen1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-56/gen1/PassingTests_refined_results_1.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-56/gen2/FailingTests_refined_results_2.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-56/gen2/Math_56_oracle_gen2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-56/gen2/PassingTests_refined_results_2.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-56/gen3/FailingTests_refined_results_3.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-56/gen3/Math_56_oracle_gen3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-56/gen3/PassingTests_refined_results_3.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-56/gen4/FailingTests_refined_results_4.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-56/gen4/Math_56_oracle_gen4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-56/gen4/PassingTests_refined_results_4.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-56/gen5/FailingTests_refined_results_5.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-56/gen5/Math_56_oracle_gen5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-56/gen5/PassingTests_refined_results_5.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-73/FailingTests_refined.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-73/PassingTests_refined.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-73/gen1/FailingTests_refined_results_1.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-73/gen1/Math_73_oracle_gen1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-73/gen1/PassingTests_refined_results_1.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-73/gen2/FailingTests_refined_results_2.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-73/gen2/Math_73_oracle_gen2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-73/gen2/PassingTests_refined_results_2.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-73/gen3/FailingTests_refined_results_3.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-73/gen3/Math_73_oracle_gen3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-73/gen3/PassingTests_refined_results_3.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-73/gen4/FailingTests_refined_results_4.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-73/gen4/Math_73_oracle_gen4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-73/gen4/PassingTests_refined_results_4.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-73/gen5/FailingTests_refined_results_5.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-73/gen5/Math_73_oracle_gen5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-73/gen5/PassingTests_refined_results_5.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-95/FailingTests_refined.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-95/PassingTests_refined.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-95/gen1/FailingTests_refined_results_1.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-95/gen1/Math_95_oracle_gen1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-95/gen1/PassingTests_refined_results_1.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-95/gen2/FailingTests_refined_results_2.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-95/gen2/Math_95_oracle_gen2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-95/gen2/PassingTests_refined_results_2.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-95/gen3/FailingTests_refined_results_3.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-95/gen3/Math_95_oracle_gen3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-95/gen3/PassingTests_refined_results_3.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-95/gen4/FailingTests_refined_results_4.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-95/gen4/Math_95_oracle_gen4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-95/gen4/PassingTests_refined_results_4.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-95/gen5/FailingTests_refined_results_5.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-95/gen5/Math_95_oracle_gen5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-95/gen5/PassingTests_refined_results_5.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-98/FailingTests_refined.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-98/FailingTests_refined_Math98_0.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-98/FailingTests_refined_Math98_1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-98/FailingTests_refined_Math98_2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-98/FailingTests_refined_Math98_3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-98/FailingTests_refined_Math98_4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-98/PassingTests_refined.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-98/gen1/Math_98_oracle_gen1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-98/gen1/PassingTests_refined_results_1.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-98/gen2/Math_98_oracle_gen2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-98/gen2/PassingTests_refined_results_2.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-98/gen3/Math_98_oracle_gen3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-98/gen3/PassingTests_refined_results_3.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-98/gen4/Math_98_oracle_gen4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-98/gen4/PassingTests_refined_results_4.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-98/gen5/Math_98_oracle_gen5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math-98/gen5/PassingTests_refined_results_5.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_103/Math_103_oracle_gen1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_103/Math_103_oracle_gen2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_103/Math_103_oracle_gen3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_103/Math_103_oracle_gen4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_103/Math_103_oracle_gen5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_2/Math_2_oracle_gen1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_2/Math_2_oracle_gen2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_2/Math_2_oracle_gen3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_2/Math_2_oracle_gen4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_2/Math_2_oracle_gen5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_20/Math_20_oracle_gen1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_20/Math_20_oracle_gen2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_20/Math_20_oracle_gen3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_20/Math_20_oracle_gen4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_20/Math_20_oracle_gen5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_39/Math_39_oracle_gen1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_39/Math_39_oracle_gen2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_39/Math_39_oracle_gen3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_39/Math_39_oracle_gen4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_39/Math_39_oracle_gen5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_50/Math_50_oracle_gen1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_50/Math_50_oracle_gen2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_50/Math_50_oracle_gen3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_50/Math_50_oracle_gen4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_50/Math_50_oracle_gen5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_53/Math_53_oracle_gen1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_53/Math_53_oracle_gen2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_53/Math_53_oracle_gen3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_53/Math_53_oracle_gen4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_53/Math_53_oracle_gen5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_58/Math_58_oracle_gen1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_58/Math_58_oracle_gen2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_58/Math_58_oracle_gen3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_58/Math_58_oracle_gen4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_58/Math_58_oracle_gen5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_60/Math_60_oracle_gen1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_60/Math_60_oracle_gen2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_60/Math_60_oracle_gen3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_60/Math_60_oracle_gen4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_60/Math_60_oracle_gen5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_70/Math_70_oracle_gen1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_70/Math_70_oracle_gen2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_70/Math_70_oracle_gen3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_70/Math_70_oracle_gen4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_70/Math_70_oracle_gen5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_74/Math_74_oracle_gen1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_74/Math_74_oracle_gen2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_74/Math_74_oracle_gen3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_74/Math_74_oracle_gen4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_74/Math_74_oracle_gen5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_8/Math_8_oracle_gen1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_8/Math_8_oracle_gen2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_8/Math_8_oracle_gen3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_8/Math_8_oracle_gen4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_8/Math_8_oracle_gen5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_81/Math_81_oracle_gen1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_81/Math_81_oracle_gen2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_81/Math_81_oracle_gen3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_81/Math_81_oracle_gen4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Math/Math_81/Math_81_oracle_gen5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Time/Time_11/Time_11_oracle_gen1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Time/Time_11/Time_11_oracle_gen2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Time/Time_11/Time_11_oracle_gen3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Time/Time_11/Time_11_oracle_gen4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Time/Time_11/Time_11_oracle_gen5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Time/Time_14/Time_14_oracle_gen1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Time/Time_14/Time_14_oracle_gen2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Time/Time_14/Time_14_oracle_gen3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Time/Time_14/Time_14_oracle_gen4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/Time/Time_14/Time_14_oracle_gen5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/oracles/defects4j_oracle_creation.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/prompts/defects4j_llm_prompts.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/prompts/defects4j_prompt_creation.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/prompts/system_prompt_template.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/prompts/user_prompt_template.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/results/aggregates.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/results/oracle_results_summary.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/results/qualitative_results.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Chart_1/FailingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Chart_1/PassingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Chart_12/PassingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Chart_5/FailingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Chart_5/PassingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Lang_16/FailingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Lang_16/PassingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Lang_20/FailingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Lang_20/PassingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Lang_39/FailingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Lang_39/PassingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Lang_41/FailingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Lang_41/PassingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Lang_45/FailingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Lang_45/PassingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Lang_46/FailingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Lang_46/PassingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Lang_50a/FailingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Lang_50a/PassingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Lang_50b/FailingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Lang_50b/PassingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Lang_51/FailingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Lang_51/PassingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Lang_55/FailingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Lang_55/PassingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Lang_59/FailingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Lang_59/PassingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Lang_61a/FailingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Lang_61a/PassingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Lang_61b/FailingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Lang_61b/PassingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Lang_7/FailingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Lang_7/PassingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Math_2/FailingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Math_2/PassingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Math_20/PassingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Math_22/FailingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Math_22/PassingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Math_49/FailingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Math_49/PassingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Math_50/FailingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Math_50/PassingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Math_53/FailingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Math_53/PassingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Math_56/FailingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Math_56/PassingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Math_58/FailingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Math_73/FailingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Math_73/PassingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Math_81/PassingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Math_95/FailingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Math_95/PassingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Math_98/FailingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/Math_98/PassingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/evorepair_extracted_tests_details.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/evorepair_extracted_tests/evorepair_extracted_tests_totals.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/extraction/extract_evorepair_test_methods.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/refinement/refine_jpype_tests.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Chart_1/FailingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Chart_1/PassingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Chart_12/PassingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Chart_5/FailingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Chart_5/PassingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Lang_16/FailingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Lang_16/PassingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Lang_20/FailingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Lang_20/PassingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Lang_39/FailingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Lang_39/PassingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Lang_41/FailingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Lang_41/PassingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Lang_45/FailingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Lang_45/PassingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Lang_46/FailingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Lang_46/PassingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Lang_50a/FailingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Lang_50a/PassingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Lang_50b/FailingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Lang_50b/PassingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Lang_51/FailingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Lang_51/PassingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Lang_55/FailingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Lang_55/PassingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Lang_59/FailingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Lang_59/PassingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Lang_61a/FailingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Lang_61a/PassingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Lang_61b/FailingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Lang_61b/PassingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Lang_7/FailingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Lang_7/PassingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Math_2/FailingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Math_2/PassingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Math_20/PassingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Math_22/FailingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Math_22/PassingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Math_49/FailingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Math_49/PassingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Math_50/FailingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Math_50/PassingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Math_53/FailingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Math_53/PassingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Math_56/FailingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Math_56/PassingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Math_58/FailingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Math_73/FailingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Math_73/PassingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Math_81/PassingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Math_95/FailingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Math_95/PassingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Math_98/FailingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/evorepair_translated_tests/Math_98/PassingTests_jpype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Defects4J_experiment/test_procurement/translation/java_to_jpype_translator.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="ROOT_SYNC" value="DONT_SYNC" />
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/.venv/harness_function.py" root0="SKIP_INSPECTION" />
+    <setting file="file://$PROJECT_DIR$/.venv/harness_function_jpype.py" root0="SKIP_INSPECTION" />
+    <setting file="file://$PROJECT_DIR$/.venv/harness_function_subprocess.py" root0="SKIP_INSPECTION" />
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
+  <component name="ProjectId" id="2tL4ktdPArvGujRzYsX6qMHSKwa" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Python.Chart_5_oracle.executor": "Run",
+    "Python.FailingTests_refined.executor": "Run",
+    "Python.FailingTests_refined_61a_0.executor": "Run",
+    "Python.FailingTests_refined_Chart5_1.executor": "Run",
+    "Python.FailingTests_refined_Lang45_0.executor": "Run",
+    "Python.Lang_61a_oracle.executor": "Run",
+    "Python.Math_49_oracle_gen4.executor": "Run",
+    "Python.PassingTests_refined.executor": "Run",
+    "Python.PassingTests_refined_Chart1_0.executor": "Run",
+    "Python.PassingTests_refined_Chart1_3.executor": "Run",
+    "Python.PassingTests_refined_Chart5_0.executor": "Run",
+    "Python.PassingTests_refined_Chart5_4.executor": "Run",
+    "Python.PassingTests_refined_Lang20_0.executor": "Run",
+    "Python.PassingTests_refined_Lang20_1.executor": "Run",
+    "Python.PassingTests_refined_Lang46_4.executor": "Run",
+    "Python.PassingTests_refined_Math95_4.executor": "Run",
+    "Python.analyse_evorepair_oracles.executor": "Run",
+    "Python.analyse_evorepair_oracles1.executor": "Run",
+    "Python.anothaone.executor": "Run",
+    "Python.atthispointwhocares.executor": "Run",
+    "Python.chart5_testcallinwsl.executor": "Run",
+    "Python.clean.executor": "Run",
+    "Python.collect_tests_by_number.executor": "Run",
+    "Python.complete_d4j_json.executor": "Run",
+    "Python.createTestPaths.executor": "Run",
+    "Python.deduped.executor": "Run",
+    "Python.defect4j_buggy_methods_extraction.executor": "Run",
+    "Python.defects4j_diff_extraction.executor": "Run",
+    "Python.defects4j_javadocs_extraction.executor": "Run",
+    "Python.defects4j_method_extraction.executor": "Run",
+    "Python.defects4j_oracle_creation.executor": "Run",
+    "Python.defects4j_oracle_creation_reworked.executor": "Run",
+    "Python.defects4j_prompt_creation.executor": "Run",
+    "Python.evorepairdata.executor": "Run",
+    "Python.extract_bug_reports.executor": "Run",
+    "Python.extract_defect4j_methods.executor": "Run",
+    "Python.extract_evorepair_test_methods.executor": "Run",
+    "Python.extract_evorepair_test_methods2.executor": "Run",
+    "Python.extract_evorepair_test_paths.executor": "Run",
+    "Python.extract_evorepair_tests_full (1).executor": "Run",
+    "Python.extract_test_values.executor": "Run",
+    "Python.get_d4j_bugs.executor": "Run",
+    "Python.harness_function2.executor": "Run",
+    "Python.harness_function3.executor": "Run",
+    "Python.harness_function_subprocess.executor": "Run",
+    "Python.java_to_jpype_translator.executor": "Run",
+    "Python.java_to_jpype_translator_IDE.executor": "Run",
+    "Python.jpype_test.executor": "Run",
+    "Python.jpype_test_gen.executor": "Run",
+    "Python.json_object_count.executor": "Run",
+    "Python.manualdrivelol.executor": "Run",
+    "Python.middle_test.executor": "Run",
+    "Python.open_ai_test.executor": "Run",
+    "Python.open_ai_test2.executor": "Run",
+    "Python.plot_oracle_results.executor": "Run",
+    "Python.refine_jpype_tests.executor": "Run",
+    "Python.run_cookiecutter3_oracle_eval.executor": "Run",
+    "Python.run_jpype_oracles_and_collect.executor": "Run",
+    "Python.test4py_oracle_creation.executor": "Run",
+    "Python.testcodeextractor.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "WebServerToolWindowFactoryState": "false",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "D:/Masterthesis/PycharmProjects/Language Generalised Oracle Generation",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "vcs.Git",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\Masterthesis\PycharmProjects\harnessFunction" />
+      <recent name="D:\Masterthesis\PycharmProjects\harnessFunction\t4p\cookiecutter3" />
+      <recent name="D:\Masterthesis\PycharmProjects\harnessFunction\Defects4J_oracles_with_evorepair_tests" />
+      <recent name="D:\Masterthesis\PycharmProjects\harnessFunction\jpype_refined1\Lang_50a" />
+      <recent name="D:\Masterthesis\PycharmProjects\harnessFunction\jpype_refined2" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\Masterthesis\PycharmProjects\Language Generalised Oracle Generation\BugsInPy_experiment\oracles\cookiecutter-3" />
+      <recent name="D:\Masterthesis\PycharmProjects\harnessFunction\t4p\cookiecutter3" />
+      <recent name="D:\Masterthesis\PycharmProjects\harnessFunction\t4p\thefuck1" />
+      <recent name="D:\Masterthesis\PycharmProjects\harnessFunction\jpype_refined2\Lang_50b" />
+      <recent name="C:\Users\anandarl\PycharmProjects\harnessFunction" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration default="true" type="ShConfigurationType">
+      <option name="SCRIPT_TEXT" value="" />
+      <option name="INDEPENDENT_SCRIPT_PATH" value="true" />
+      <option name="SCRIPT_PATH" value="" />
+      <option name="SCRIPT_OPTIONS" value="" />
+      <option name="INDEPENDENT_SCRIPT_WORKING_DIRECTORY" value="true" />
+      <option name="SCRIPT_WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="INDEPENDENT_INTERPRETER_PATH" value="true" />
+      <option name="INTERPRETER_PATH" value="wsl.exe" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="EXECUTE_IN_TERMINAL" value="true" />
+      <option name="EXECUTE_SCRIPT_FILE" value="true" />
+      <envs />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="ShConfigurationType">
+      <option name="SCRIPT_TEXT" value="" />
+      <option name="INDEPENDENT_SCRIPT_PATH" value="true" />
+      <option name="SCRIPT_PATH" value="" />
+      <option name="SCRIPT_OPTIONS" value="" />
+      <option name="INDEPENDENT_SCRIPT_WORKING_DIRECTORY" value="true" />
+      <option name="SCRIPT_WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="INDEPENDENT_INTERPRETER_PATH" value="true" />
+      <option name="INTERPRETER_PATH" value="wsl.exe" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="EXECUTE_IN_TERMINAL" value="true" />
+      <option name="EXECUTE_SCRIPT_FILE" value="true" />
+      <envs />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-1d06a55b98c1-74d2a5396914-JavaScript-PY-241.14494.241" />
+        <option value="bundled-python-sdk-0509580d9d50-28c9f5db9ffe-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-241.14494.241" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="3ccf002a-4425-483a-b28a-40760b973830" name="Changes" comment="" />
+      <created>1740118170133</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1740118170133</updated>
+      <workItem from="1740118187524" duration="3889000" />
+      <workItem from="1740470165351" duration="17000" />
+      <workItem from="1741200195490" duration="434000" />
+      <workItem from="1741200644780" duration="1453000" />
+      <workItem from="1741202131467" duration="85000" />
+      <workItem from="1741202230067" duration="3835000" />
+      <workItem from="1741237943696" duration="7041000" />
+      <workItem from="1742222893795" duration="42000" />
+      <workItem from="1742222958658" duration="351000" />
+      <workItem from="1742456479596" duration="3986000" />
+      <workItem from="1743571823566" duration="1349000" />
+      <workItem from="1743582696082" duration="2474000" />
+      <workItem from="1743585728571" duration="264000" />
+      <workItem from="1743586055435" duration="12781000" />
+      <workItem from="1744111754126" duration="4864000" />
+      <workItem from="1744703082795" duration="29664000" />
+      <workItem from="1747226843434" duration="1946000" />
+      <workItem from="1747293984763" duration="5762000" />
+      <workItem from="1749706319409" duration="6886000" />
+      <workItem from="1751432936357" duration="8594000" />
+      <workItem from="1751452562064" duration="10005000" />
+      <workItem from="1752049246834" duration="143918000" />
+      <workItem from="1754538753662" duration="334000" />
+      <workItem from="1756788782808" duration="15626000" />
+      <workItem from="1756884877576" duration="48541000" />
+      <workItem from="1757502232399" duration="6227000" />
+      <workItem from="1758103856048" duration="9155000" />
+      <workItem from="1758702030845" duration="16000" />
+      <workItem from="1758702063406" duration="2855000" />
+      <workItem from="1759391304446" duration="4086000" />
+      <workItem from="1760515706358" duration="2326000" />
+      <workItem from="1760518225028" duration="71035000" />
+      <workItem from="1761728935725" duration="8027000" />
+      <workItem from="1761738512063" duration="3346000" />
+      <workItem from="1762344895231" duration="18204000" />
+      <workItem from="1764229543090" duration="172595000" />
+      <workItem from="1765267823519" duration="30230000" />
+      <workItem from="1765422456441" duration="71175000" />
+      <workItem from="1765856816545" duration="33954000" />
+      <workItem from="1766500389575" duration="4694000" />
+      <workItem from="1766505354269" duration="299000" />
+      <workItem from="1766505720143" duration="1223000" />
+      <workItem from="1766506986186" duration="181000" />
+      <workItem from="1766507287663" duration="1241000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="master" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="LLM-Driven Language Generalised Test Oracle Generation" />
+    <option name="LAST_COMMIT_MESSAGE" value="LLM-Driven Language Generalised Test Oracle Generation" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/jpype_out/Lang_16/FailingTests_jpype.py</url>
+          <line>1</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/../../evorepair_translated_tests_out/Chart_5/PassingTests_jpype.py</url>
+          <line>53</line>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/jpype_test_gen.py</url>
+          <option name="timeStamp" value="5" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/jpype_refined1/Lang_16/FailingTests_refined.py</url>
+          <line>132</line>
+          <option name="timeStamp" value="7" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/jpype_refined1/Lang_20/FailingTests_refined.py</url>
+          <line>821</line>
+          <option name="timeStamp" value="9" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/AbstractCategoryItemRenderer_java$extract_evorepair_test_paths.coverage" NAME="extract_evorepair_test_paths Coverage Results" MODIFIED="1756789253225" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/ExtendedMessageFormat_java$analyse_evorepair_oracles1.coverage" NAME="analyse_evorepair_oracles1 Coverage Results" MODIFIED="1765431019724" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/AbstractCategoryItemRenderer_java$open_ai_test.coverage" NAME="open_ai_test Coverage Results" MODIFIED="1760536959823" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/AbstractCategoryItemRenderer_java$FailingTests_refined.coverage" NAME="FailingTests_refined Coverage Results" MODIFIED="1761804395708" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/jpype_refined/Chart_5" />
+    <SUITE FILE_PATH="coverage/ExtendedMessageFormat_java$clean.coverage" NAME="clean Coverage Results" MODIFIED="1765428919869" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/ExtendedMessageFormat_java$PassingTests_refined_Math95_4.coverage" NAME="PassingTests_refined_Math95_4 Coverage Results" MODIFIED="1765279614282" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/jpype_refined2/Math_95" />
+    <SUITE FILE_PATH="coverage/ExtendedMessageFormat_java$FailingTests_refined_61a_0.coverage" NAME="FailingTests_refined_61a_0 Coverage Results" MODIFIED="1765191201037" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/jpype_refined2/Lang_61a" />
+    <SUITE FILE_PATH="coverage/AbstractCategoryItemRenderer_java$extract_evorepair_tests_full__1_.coverage" NAME="extract_evorepair_tests_full (1) Coverage Results" MODIFIED="1760709231548" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$USER_HOME$/Downloads" />
+    <SUITE FILE_PATH="coverage/ExtendedMessageFormat_java$PassingTests_refined_Chart5_0.coverage" NAME="PassingTests_refined_Chart5_0 Coverage Results" MODIFIED="1764343336231" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/jpype_refined1/Chart_5" />
+    <SUITE FILE_PATH="coverage/ExtendedMessageFormat_java$Math_49_oracle_gen4.coverage" NAME="Math_49_oracle_gen4 Coverage Results" MODIFIED="1765216603681" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/oracles_d4j_final/Math49" />
+    <SUITE FILE_PATH="coverage/AbstractCategoryItemRenderer_java$collect_tests_by_number.coverage" NAME="collect_tests_by_number Coverage Results" MODIFIED="1756895246979" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/ExtendedMessageFormat_java$java_to_jpype_translator.coverage" NAME="java_to_jpype_translator Coverage Results" MODIFIED="1764856164890" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/ExtendedMessageFormat_java$anothaone.coverage" NAME="anothaone Coverage Results" MODIFIED="1766082229139" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/ExtendedMessageFormat_java$run_cookiecutter3_oracle_eval.coverage" NAME="run_cookiecutter3_oracle_eval Coverage Results" MODIFIED="1764233539991" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/BugsInPy_full/workspace/cookiecutter" />
+    <SUITE FILE_PATH="coverage/ExtendedMessageFormat_java$PassingTests_refined_Lang46_4.coverage" NAME="PassingTests_refined_Lang46_4 Coverage Results" MODIFIED="1764670551895" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/jpype_refined1/Lang_46" />
+    <SUITE FILE_PATH="coverage/AbstractCategoryItemRenderer_java$jpype_test_gen.coverage" NAME="jpype_test_gen Coverage Results" MODIFIED="1760600483138" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/ExtendedMessageFormat_java$PassingTests_refined.coverage" NAME="PassingTests_refined Coverage Results" MODIFIED="1765396906749" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/jpype_refined1/Lang_50a" />
+    <SUITE FILE_PATH="coverage/ExtendedMessageFormat_java$PassingTests_refined_Chart5_4.coverage" NAME="PassingTests_refined_Chart5_4 Coverage Results" MODIFIED="1764252929640" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/jpype_refined1/Chart_5" />
+    <SUITE FILE_PATH="coverage/ExtendedMessageFormat_java$open_ai_test2.coverage" NAME="open_ai_test2 Coverage Results" MODIFIED="1765392487279" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/AbstractCategoryItemRenderer_java$java_to_jpype_translator_IDE.coverage" NAME="java_to_jpype_translator_IDE Coverage Results" MODIFIED="1761762101107" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/ExtendedMessageFormat_java$PassingTests_refined_Lang20_0.coverage" NAME="PassingTests_refined_Lang20_0 Coverage Results" MODIFIED="1764418490987" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/jpype_refined1/Lang_20" />
+    <SUITE FILE_PATH="coverage/AbstractCategoryItemRenderer_java$extract_test_values.coverage" NAME="extract_test_values Coverage Results" MODIFIED="1756885744190" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/ExtendedMessageFormat_java$FailingTests_refined_Lang45_0.coverage" NAME="FailingTests_refined_Lang45_0 Coverage Results" MODIFIED="1764513774364" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/jpype_refined1/Lang_45" />
+    <SUITE FILE_PATH="coverage/ExtendedMessageFormat_java$test4py_oracle_creation.coverage" NAME="test4py_oracle_creation Coverage Results" MODIFIED="1765863846683" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/ExtendedMessageFormat_java$FailingTests_refined_Chart5_1.coverage" NAME="FailingTests_refined_Chart5_1 Coverage Results" MODIFIED="1764255661073" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/jpype_refined1/Chart_5" />
+    <SUITE FILE_PATH="coverage/ExtendedMessageFormat_java$FailingTests_refined.coverage" NAME="FailingTests_refined Coverage Results" MODIFIED="1765396885939" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/jpype_refined1/Lang_50a" />
+    <SUITE FILE_PATH="coverage/AbstractCategoryItemRenderer_java$testcodeextractor.coverage" NAME="testcodeextractor Coverage Results" MODIFIED="1757504567831" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/ExtendedMessageFormat_java$analyse_evorepair_oracles.coverage" NAME="analyse_evorepair_oracles Coverage Results" MODIFIED="1765429867417" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/ExtendedMessageFormat_java$PassingTests_refined_Lang20_1.coverage" NAME="PassingTests_refined_Lang20_1 Coverage Results" MODIFIED="1764418601645" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/jpype_refined1/Lang_20" />
+    <SUITE FILE_PATH="coverage/ExtendedMessageFormat_java$refine_jpype_tests.coverage" NAME="refine_jpype_tests Coverage Results" MODIFIED="1764856220883" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/AbstractCategoryItemRenderer_java$chart5_testcallinwsl.coverage" NAME="chart5_testcallinwsl Coverage Results" MODIFIED="1756960254195" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/AbstractCategoryItemRenderer_java$defects4j_prompt_creation.coverage" NAME="defects4j_prompt_creation Coverage Results" MODIFIED="1761752022242" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/AbstractCategoryItemRenderer_java$run_jpype_oracles_and_collect.coverage" NAME="run_jpype_oracles_and_collect Coverage Results" MODIFIED="1761772084003" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/ExtendedMessageFormat_java$PassingTests_refined_Chart1_3.coverage" NAME="PassingTests_refined_Chart1_3 Coverage Results" MODIFIED="1765426406800" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Defects4J_oracles_with_evorepair_tests/Chart_1" />
+    <SUITE FILE_PATH="coverage/AbstractCategoryItemRenderer_java$evorepairdata.coverage" NAME="evorepairdata Coverage Results" MODIFIED="1758104836895" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/AbstractCategoryItemRenderer_java$jpype_test.coverage" NAME="jpype_test Coverage Results" MODIFIED="1760529082472" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/ExtendedMessageFormat_java$PassingTests_refined_Chart1_0.coverage" NAME="PassingTests_refined_Chart1_0 Coverage Results" MODIFIED="1765019075918" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/jpype_refined1/Chart_1" />
+    <SUITE FILE_PATH="coverage/AbstractCategoryItemRenderer_java$extract_bug_reports.coverage" NAME="extract_bug_reports Coverage Results" MODIFIED="1761733243174" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/AbstractCategoryItemRenderer_java$refine_jpype_tests.coverage" NAME="refine_jpype_tests Coverage Results" MODIFIED="1761771855518" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/AbstractCategoryItemRenderer_java$defects4j_oracle_creation.coverage" NAME="defects4j_oracle_creation Coverage Results" MODIFIED="1761807569701" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/AbstractCategoryItemRenderer_java$defects4j_oracle_creation_reworked.coverage" NAME="defects4j_oracle_creation_reworked Coverage Results" MODIFIED="1761749128146" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/AbstractCategoryItemRenderer_java$extract_evorepair_test_methods.coverage" NAME="extract_evorepair_test_methods Coverage Results" MODIFIED="1761760761837" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/ExtendedMessageFormat_java$extract_evorepair_test_methods.coverage" NAME="extract_evorepair_test_methods Coverage Results" MODIFIED="1764854892401" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/AbstractCategoryItemRenderer_java$complete_d4j_json.coverage" NAME="complete_d4j_json Coverage Results" MODIFIED="1760594591186" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/ExtendedMessageFormat_java$java_to_jpype_translator_IDE.coverage" NAME="java_to_jpype_translator_IDE Coverage Results" MODIFIED="1762351169220" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/AbstractCategoryItemRenderer_java$createTestPaths.coverage" NAME="createTestPaths Coverage Results" MODIFIED="1756891891620" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/ExtendedMessageFormat_java$Lang_61a_oracle.coverage" NAME="Lang_61a_oracle Coverage Results" MODIFIED="1765194429289" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/oracles_d4j_oneshot_2" />
+    <SUITE FILE_PATH="coverage/ExtendedMessageFormat_java$plot_oracle_results.coverage" NAME="plot_oracle_results Coverage Results" MODIFIED="1765431945290" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/AbstractCategoryItemRenderer_java$get_d4j_bugs.coverage" NAME="get_d4j_bugs Coverage Results" MODIFIED="1760588216806" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/ExtendedMessageFormat_java$atthispointwhocares.coverage" NAME="atthispointwhocares Coverage Results" MODIFIED="1766070471301" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/ExtendedMessageFormat_java$extract_evorepair_test_methods2.coverage" NAME="extract_evorepair_test_methods2 Coverage Results" MODIFIED="1764855576949" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/AbstractCategoryItemRenderer_java$Chart_5_oracle.coverage" NAME="Chart_5_oracle Coverage Results" MODIFIED="1756957563109" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/oracles_helperpathsplaceholder_3" />
+  </component>
+</project>

@@ -1,0 +1,28 @@
+Details
+-
+Bug
+-
+Status: Closed
+-
+Major
+-
+Resolution: Fixed
+-
+3.0
+-
+None
+-
+None
+Description
+Running the following:
+double[] observations =
+;
+GaussianFitter g =
+new GaussianFitter(new LevenbergMarquardtOptimizer());
+for (int index = 0; index < 27; index++)
+{ g.addObservedPoint(index, observations[index]); }g.fit();
+Results in:
+org.apache.commons.math.exception.NotStrictlyPositiveException: -1.277 is smaller than, or equal to, the minimum (0)
+at org.apache.commons.math.analysis.function.Gaussian$Parametric.validateParameters(Gaussian.java:184)
+at org.apache.commons.math.analysis.function.Gaussian$Parametric.value(Gaussian.java:129)
+I'm guessing the initial guess for sigma is off.

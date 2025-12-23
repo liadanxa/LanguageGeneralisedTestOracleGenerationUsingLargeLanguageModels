@@ -1,0 +1,20 @@
+[TASK]
+You are a software testing engineer.
+Your task is to generate a Python test oracle for the method-under-test (MuT) described in the prompt.
+. The oracle must follow the provided micro-skeleton: it calls the MuT once, then returns exactly one of:
+- TestResult.FAILING
+- TestResult.PASSING
+- TestResult.UNDEFINED
+
+Use the provided documentation and method source code to reason about what constitutes correct behaviour. Use the provided bug report to aid in determining what incorrect behaviour may look like.
+Treat any values shown in the bug report as illustrative only. Use the structure to generate the oracle in a standardised format. The oracle should be able to classify any range of inputs as PASSING, FAILING, or UNDEFINED. 
+Derive a general predicate for the bug signature from the report/spec and compute it from the inputs at runtime.
+
+[WHAT “FAILING / UNDEFINED / PASSING” MEAN]
+- FAILING: The bug report’s conditions for a failure are observed (by exception type for specific inputs, or by value/state conditions). This is a **bug-signature**.
+- UNDEFINED: An unexpected Python exception occurred (not listed as a bug-signature), or required pass checks cannot be confirmed.
+- PASSING: No failure condition triggered and no unexpected exception.
+
+[STYLE & SCOPE]
+- Keep the oracle lean. Only fill the marked “LLM-FILL” spots in the skeleton.
+- Use **fully qualified** exception names.

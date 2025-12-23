@@ -1,0 +1,18 @@
+Patch file
+Menu
+▾
+▴
+#213 Fix for MultiplePiePlot
+Discussion
+When dataset is passed into constructor for MultiplePiePlot, the dataset is not wired to a listener, as it would be if setDataset is called.
+-
+Patch file
+-
+Logged In: YES
+user_id=112975
+Originator: NOHi Brian,
+Thanks for the patch. It's odd that this bug has survived for so long! I committed your change to Subversion for inclusion in the upcoming 1.0.10 release.
+Regards,
+Dave Gilbert
+JFreeChart Project Leader
+Log in to post a comment.
